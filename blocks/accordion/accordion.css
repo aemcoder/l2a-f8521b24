@@ -1,0 +1,65 @@
+.accordion {
+  --accordion-border: 1px solid #ddd8cf;
+  --accordion-radius: 16px;
+  --accordion-gap: 12px;
+  --accordion-padding: 16px 24px;
+  --accordion-question-size: 18px;
+  --accordion-question-weight: 600;
+  --accordion-icon-color: #e8641a;
+}
+
+.accordion > div {
+  border: var(--accordion-border);
+  border-radius: var(--accordion-radius);
+  margin-bottom: var(--accordion-gap);
+  overflow: hidden;
+}
+
+.accordion .accordion-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: var(--accordion-padding);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: var(--accordion-question-size);
+  font-weight: var(--accordion-question-weight);
+  font-family: var(--body-font-family, inherit);
+  color: var(--text-color, #0f1a14);
+  text-align: left;
+  line-height: 1.4;
+}
+
+.accordion .accordion-question:hover {
+  background-color: #fafaf8;
+}
+
+.accordion .accordion-icon {
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--accordion-icon-color);
+  flex-shrink: 0;
+  margin-left: 16px;
+  line-height: 1;
+}
+
+.accordion .accordion-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  padding: 0 24px;
+}
+
+.accordion .accordion-item--open .accordion-answer {
+  max-height: 500px;
+  padding: 0 24px 20px;
+}
+
+.accordion .accordion-answer p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-color, #0f1a14);
+}

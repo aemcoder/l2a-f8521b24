@@ -1,0 +1,124 @@
+/* Tabs block */
+.tabs {
+  --tabs-active-color: var(--text-color, #0f1a14);
+  --tabs-inactive-color: #c8c2b8;
+  --tabs-accent: var(--accent-color, #e8641a);
+  --tabs-card-radius: 20px;
+  --tabs-card-body-padding: 24px 16px;
+  --tabs-grid-gap: 16px;
+}
+
+/* Tab menu */
+.tabs .tabs-menu {
+  display: flex;
+  gap: 0;
+  margin-bottom: 32px;
+}
+
+.tabs .tabs-menu-btn {
+  background: none;
+  border: none;
+  border-bottom: 4px solid transparent;
+  padding: 12px 24px;
+  font-family: var(--heading-font-family, sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--tabs-inactive-color);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.tabs .tabs-menu-btn:hover {
+  color: var(--tabs-active-color);
+}
+
+.tabs .tabs-menu-btn.is-active {
+  color: var(--tabs-active-color);
+  border-bottom-color: var(--tabs-accent);
+}
+
+/* Tab panels */
+.tabs .tabs-panel {
+  display: none;
+}
+
+.tabs .tabs-panel.is-active {
+  display: block;
+}
+
+/* Card grid */
+.tabs .tabs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--tabs-grid-gap);
+}
+
+@media (width >= 480px) {
+  .tabs .tabs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 700px) {
+  .tabs .tabs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Card */
+.tabs .tabs-card {
+  background: #fff;
+  border-radius: var(--tabs-card-radius);
+  overflow: hidden;
+}
+
+.tabs .tabs-card-image {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.tabs .tabs-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tabs .tabs-card-body {
+  padding: var(--tabs-card-body-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Tag pill */
+.tabs .tabs-card-tag {
+  display: inline-flex;
+  align-items: center;
+  background: var(--tabs-accent);
+  color: #fff;
+  padding: 5px 8px 3px;
+  border-radius: 9999px;
+  font-size: 10.4px;
+  font-weight: 600;
+  width: fit-content;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Card title */
+.tabs .tabs-card-body h3 {
+  font-family: var(--heading-font-family, sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--tabs-active-color);
+  margin: 0 0 4px;
+  line-height: 1.3;
+}
+
+/* Card description */
+.tabs .tabs-card-desc {
+  font-size: 14px;
+  color: #7a8a80;
+  margin: 0;
+  line-height: 1.4;
+}

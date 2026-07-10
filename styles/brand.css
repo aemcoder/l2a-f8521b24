@@ -1,0 +1,21 @@
+/* Brand tokens extracted from https://wknd-adventures.com/basecamp.html */
+:root {
+  --heading-font-family: "Syncopate", "Inter", sans-serif;
+  --body-font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --background-color: #ffffff;
+  --text-color: #0f1a14;
+  --link-color: #0f1a14;
+  --link-hover-color: #e8641a;
+
+  --accent-color: #e8641a;
+  --accent-hover-color: #cf5412;
+  --dark-color: #0f1a14;
+  --light-color: #f5f4f0;
+
+  --section-padding: 64px;
+  --nav-height: 75px;
+  --content-max-width: 1200px;
+}
+
+html, body { overflow: auto !important; }
